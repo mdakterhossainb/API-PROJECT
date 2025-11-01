@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.slides {
+    display: flex;
+}
+.slider {
+    position: relative;
+    overflow: hidden;
+    width: 500px;
+    height: 300px;
+    border: 3px solid rgba(red, rgb(255, 255, 255), rgb(255, 255, 255), alpha);
+    border-radius: 11px;
+    box-shadow: 4px 6px 11px black, -4px -6px 11px;
+}
+.slide {
+    min-width: 100%;
+    min-height: 100%;
+}
+.controls {
+    position: absolute;
+    top: 50%;
+    display: flex;
+    transform: translateY(-50%);
+    justify-content: space-between;
+    width: 100%;
+}

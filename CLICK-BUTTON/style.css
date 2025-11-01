@@ -1,0 +1,19 @@
+.container {
+    width: 500px;
+    margin: 111px auto;
+    text-align: center;
+}
+h1 {
+    font-size: 5rem;
+}
+button {
+    font-size: 3rem;
+    margin: 22px;
+    cursor: pointer;
+
+    padding: 0 23px;
+}
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
